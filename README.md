@@ -1,6 +1,6 @@
 # JavaFX Gradle Plugin
 
-Simplifies working with JavaFX 11+ for gradle projects.
+Simplifies working with JavaFX 17+ for gradle projects.
 
 [![Gradle Plugin Portal](https://img.shields.io/maven-metadata/v/https/plugins.gradle.org/m2/org/openjfx/javafxplugin/org.openjfx.javafxplugin.gradle.plugin/maven-metadata.xml.svg?label=Gradle%20Plugin)](https://plugins.gradle.org/plugin/org.openjfx.javafxplugin)
 ![Github Actions](https://github.com/openjfx/javafx-gradle-plugin/actions/workflows/build.yml/badge.svg)
